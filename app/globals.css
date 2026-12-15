@@ -1,0 +1,9 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+html{scroll-behavior:smooth;background:#0A0A0A}
+body{@apply bg-bg text-zinc-300 antialiased font-body}
+h1,h2,h3{@apply font-display text-white tracking-tight}
+:focus-visible{outline:2px solid #8b8cff;outline-offset:3px}
+@keyframes drift{to{transform:translate(10%,8%) scale(1.2)}}
+.aura{animation:drift 20s ease-in-out infinite alternate}
+.glass{background:rgba(20,20,20,.6);backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.07)}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important;transition:none!important}}
